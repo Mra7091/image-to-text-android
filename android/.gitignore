@@ -1,0 +1,50 @@
+# Android Gradle files
+/.gradle
+/build/
+
+# Local configuration file (should not be versioned)
+/local.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Signing configs
+ signing-configs/
+
+# Proguard files
+proguard-android-optimize.txt
+proguard-rules.pro
+
+# Generated assets
+/assets
+
+# Generated source output
+/generated/
+
+# IntelliJ / Android Studio
+*.iws
+*.iml
+*.ipr
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Backup files
+*. backup
+
+# Keystore buffer
+*.bak
+
+# Upload Keystore
+*.uploaded.*
+
+# Release
+/release/
+
+# Maven / Gradle cache (root level)
+/gradle/wrapper/gradle-wrapper.jar
