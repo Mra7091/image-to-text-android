@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">متن از تصویر</string>
+    <string name="tile_label">متن از تصویر</string>
+    <string name="notif_channel_name">گرفتن تصویر صفحه</string>
+    <string name="notif_capturing">در حال گرفتن یک فریم از صفحه…</string>
+</resources>
